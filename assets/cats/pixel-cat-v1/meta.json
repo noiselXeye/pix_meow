@@ -1,0 +1,27 @@
+{
+  "name": "pixel-cat-v1",
+  "canvas": { "width": 32, "height": 32 },
+  "anchor": { "type": "bottom-center" },
+  "states": {
+    "idle": {
+      "frames": ["idle/idle_01.png", "idle/idle_02.png"],
+      "fps": 1.5,
+      "loop": true
+    },
+    "sleep": {
+      "frames": ["sleep/sleep_01.png", "sleep/sleep_02.png"],
+      "fps": 1.0,
+      "loop": true
+    },
+    "walk_left": {
+      "frames": ["walk_left/walk_left_01.png", "walk_left/walk_left_02.png"],
+      "fps": 4.0,
+      "loop": true
+    },
+    "walk_right": {
+      "frames": ["walk_right/walk_right_01.png", "walk_right/walk_right_02.png"],
+      "fps": 4.0,
+      "loop": true
+    }
+  }
+}
